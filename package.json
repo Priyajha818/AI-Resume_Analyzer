@@ -1,0 +1,14 @@
+{
+    "name": "ai-resume-analyzer",
+    "version": "1.0.0",
+    "description": "Premium AI Resume Analyzer with pink theme",
+    "main": "index.html",
+    "scripts": {
+        "start": "npx -y serve .",
+        "dev": "npx -y live-server ."
+    },
+    "dependencies": {},
+    "devDependencies": {
+        "live-server": "^1.2.2"
+    }
+}
